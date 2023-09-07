@@ -6,13 +6,11 @@
 
 在项目初期，我们也曾尝试过直接让ChatGPT来生成SQL，但经过多轮prompt优化调整，
 
-### 为什么需要ChatBI
+### 引入Semantic Layer
 
+### 引入SchemaMapper
 
+### 引入Semantic Corrector
 
-### 为什么需要超音数
+### 引入RuleBased Parser
 
-
-
-### 为什么需要语义层
-![截屏2023-02-22 21 00 00](https://github.com/jerryjzhang/supersonic/assets/3949293/5e108352-4ca9-40b5-ada8-a19feb60970c)
